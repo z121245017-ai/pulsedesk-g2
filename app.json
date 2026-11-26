@@ -1,0 +1,29 @@
+{
+  "package_id": "io.pulsedesk.g2",
+  "edition": "202601",
+  "name": "PulseDesk G2",
+  "version": "1.0.0",
+  "min_app_version": "2.2.10",
+  "min_sdk_version": "0.0.16",
+  "entrypoint": "index.html",
+  "permissions": [
+    {
+      "name": "network",
+      "desc": "Fetch live multi-exchange market data from Binance, OKX, Bybit, and Coinbase, and optionally talk to your local testnet/Telegram bridge.",
+      "whitelist": [
+        "https://api.binance.com",
+        "https://fapi.binance.com",
+        "https://testnet.binance.vision",
+        "https://www.okx.com",
+        "https://api.bybit.com",
+        "https://api.exchange.coinbase.com",
+        "https://api.coinbase.com",
+        "http://127.0.0.1:8787",
+        "http://localhost:8787"
+      ]
+    }
+  ],
+  "supported_languages": [
+    "en"
+  ]
+}
